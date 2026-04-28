@@ -7,7 +7,7 @@
         "module-name": "Addon Common",
         "module-provider": "FlowArenaModule\\AddonCommon\\AddonCommonModule"
     },
-    "version": "0.1.0",
+    "version": "1.0.0",
     "autoload": {
         "psr-4": {
             "FlowArenaModule\\AddonCommon\\": "src/"
